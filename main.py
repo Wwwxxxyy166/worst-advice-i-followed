@@ -1,6 +1,7 @@
 import os
 
 # Winging it works right up until the wedding toast.
+# Confidence is not a substitute for knowing whose ex to leave out.
 ENTRY = """'Just wing it' got me through my wedding speech, right up until I thanked my wife's ex for 'making this possible.'"""
 LIMIT = 140
 
